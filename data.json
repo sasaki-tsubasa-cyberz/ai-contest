@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 12:48",
+  "generatedAt": "2026-11-29 11:56",
   "contests": [
     {
       "name": "The Chroma Awards - Season 2",
@@ -282,6 +282,20 @@
       "firstSeen": "2026-06-25"
     },
     {
+      "name": "Fantasia (AI films)",
+      "organizer": "Fantasia International Film Festival",
+      "region": "国際",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-01",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-10-08"
+    },
+    {
       "name": "AI Filmfest 2027",
       "organizer": "AI Film Academy™",
       "region": "国際（スペイン、マラガ）",
@@ -294,20 +308,6 @@
       "source": "AI Film Academy™ - Skool",
       "status": "締切間近",
       "firstSeen": "2026-11-06"
-    },
-    {
-      "name": "Fantasia (AI films)",
-      "organizer": null,
-      "region": "カナダ（モントリオール）",
-      "category": "映画",
-      "start": null,
-      "deadline": "2026-12-01",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "締切間近",
-      "firstSeen": "2026-10-08"
     },
     {
       "name": "The Year of More (ElevenCreative Competition Vol. 2)",
@@ -436,6 +436,20 @@
       "firstSeen": "2026-10-11"
     },
     {
+      "name": "Artefact AI Film Festival",
+      "organizer": null,
+      "region": "国際（フランス・パリ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-02",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver, AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-08-29"
+    },
+    {
       "name": "Artefact AI Film Festival x mk2",
       "organizer": null,
       "region": "フランス（パリ）",
@@ -462,20 +476,6 @@
       "source": "Greenroll",
       "status": "締切間近",
       "firstSeen": "2026-11-13"
-    },
-    {
-      "name": "Artefact AI Film Festival",
-      "organizer": "Artefact AI Film Festival",
-      "region": "国際（フランス、パリ）",
-      "category": "AI映画",
-      "start": null,
-      "deadline": "2026-12-02",
-      "prize": null,
-      "requirement": "AI映画",
-      "url": null,
-      "source": "AI Film Festivals (AI Film Society)",
-      "status": "締切間近",
-      "firstSeen": "2026-08-29"
     },
     {
       "name": "Artefact AI Film Festival 2026",
@@ -520,6 +520,48 @@
       "firstSeen": "2026-08-05"
     },
     {
+      "name": "1 Billion AI Film Award 2027",
+      "organizer": "1 Billion Followers Summit",
+      "region": "国際",
+      "category": "短編映画",
+      "start": "2026-09-30",
+      "deadline": "2026-12-05",
+      "prize": "$1,000,000 Grand Prize",
+      "requirement": "5〜7分のオリジナル作品。70%以上がSeedanceで生成されていること。横型（16:9）、1080p。英語字幕必須。",
+      "url": "https://1billionfollowers.com/ai-film-award-2027/",
+      "source": "公式, AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-11-23"
+    },
+    {
+      "name": "Jaipur IFF World AI Cinema Competition",
+      "organizer": "Jaipur International Film Festival",
+      "region": "国際（インド・ジャイプール）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-05",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-10-31"
+    },
+    {
+      "name": "AI Artist Festival",
+      "organizer": null,
+      "region": "国際",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-05",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-10-23"
+    },
+    {
       "name": "World AI Cinema & Creativity Festival (WAICF), Jaipur 2027",
       "organizer": "WAICF",
       "region": "インド（ジャイプール）",
@@ -546,48 +588,6 @@
       "source": "1 Billion Followers Summit公式ページ",
       "status": "締切間近",
       "firstSeen": "2026-11-22"
-    },
-    {
-      "name": "Jaipur IFF World AI Cinema Competition",
-      "organizer": null,
-      "region": "インド（ジャイプール）",
-      "category": "AIシネマ",
-      "start": null,
-      "deadline": "2026-12-05",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "締切間近",
-      "firstSeen": "2026-10-31"
-    },
-    {
-      "name": "AI Artist Festival",
-      "organizer": null,
-      "region": "国際",
-      "category": "AIアート/映画",
-      "start": null,
-      "deadline": "2026-12-05",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "締切間近",
-      "firstSeen": "2026-10-23"
-    },
-    {
-      "name": "1 Billion AI Film Award 2027",
-      "organizer": "1 Billion Followers Summit, TikTok, Dreamina Seedance",
-      "region": "国際（ドバイ）",
-      "category": "短編映画",
-      "start": "2026-09-30",
-      "deadline": "2026-12-05",
-      "prize": "1,000,000ドル",
-      "requirement": "5～7分のオリジナル短編映画。70%以上がDreamina Seedanceで生成されていること。英語字幕必須。",
-      "url": "https://1billionfollowers.com/ai-film-award",
-      "source": "公式",
-      "status": "締切間近",
-      "firstSeen": "2026-11-23"
     },
     {
       "name": "AI Artist Festival: 6th season",
@@ -717,13 +717,13 @@
     },
     {
       "name": "Raindance (AI films)",
-      "organizer": null,
-      "region": "英国（ロンドン）",
-      "category": "映画",
+      "organizer": "Raindance Film Festival",
+      "region": "国際",
+      "category": "AI映画",
       "start": null,
       "deadline": "2026-12-07",
       "prize": null,
-      "requirement": null,
+      "requirement": "AIを活用した映画作品",
       "url": null,
       "source": "ScreenWeaver",
       "status": "締切間近",
@@ -760,14 +760,14 @@
     {
       "name": "Turquoise International AI Film Festival",
       "organizer": null,
-      "region": "トルコ（アンカラ）",
-      "category": "映画",
+      "region": "国際（トルコ・アンカラ）",
+      "category": "AI映画",
       "start": null,
       "deadline": "2026-12-10",
       "prize": null,
       "requirement": null,
       "url": null,
-      "source": "AI Film Festivals",
+      "source": "AI Film Society",
       "status": "締切間近",
       "firstSeen": "2026-11-25"
     },
@@ -828,6 +828,20 @@
       "firstSeen": "2026-11-17"
     },
     {
+      "name": "NEXTALE Award",
+      "organizer": null,
+      "region": "国際",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-14",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-11-17"
+    },
+    {
       "name": "NEXTALE Award: Best AI Short Drama",
       "organizer": "NEXTALE",
       "region": "国際",
@@ -840,20 +854,6 @@
       "source": "Curious Refuge",
       "status": "締切間近",
       "firstSeen": "2026-11-18"
-    },
-    {
-      "name": "NEXTALE Award",
-      "organizer": null,
-      "region": "国際",
-      "category": "映画/シリーズ",
-      "start": null,
-      "deadline": "2026-12-14",
-      "prize": null,
-      "requirement": "AI生成された映画またはシリーズ。",
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "締切間近",
-      "firstSeen": "2026-11-17"
     },
     {
       "name": "第2回 東京芸大 Create with AI 作品募集",
@@ -884,16 +884,58 @@
       "firstSeen": "2026-10-30"
     },
     {
+      "name": "World AI Film Festival (WAIFF) - Frankfurt Edition",
+      "organizer": "World AI Film Festival",
+      "region": "国際（ドイツ・フランクフルト）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-15",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": "https://www.worldaifilmfest.com/",
+      "source": "公式",
+      "status": "締切間近",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "name": "Gossip Goblin x Showrunner Competition",
+      "organizer": null,
+      "region": "国際",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-15",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-10-23"
+    },
+    {
+      "name": "Florence AI Festival (FAIF)",
+      "organizer": null,
+      "region": "国際（イタリア・フィレンツェ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2026-12-15",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver, AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-10-16"
+    },
+    {
       "name": "Flick AI Film Festival",
       "organizer": null,
       "region": "国際（オンライン）",
-      "category": "映画",
+      "category": "AI映画",
       "start": null,
       "deadline": "2026-12-15",
       "prize": null,
       "requirement": null,
       "url": null,
-      "source": "AI Film Festivals",
+      "source": "AI Film Society",
       "status": "締切間近",
       "firstSeen": "2026-10-31"
     },
@@ -952,34 +994,6 @@
       "source": "GenFlix",
       "status": "締切間近",
       "firstSeen": "2026-11-18"
-    },
-    {
-      "name": "Gossip Goblin x Showrunner Competition",
-      "organizer": null,
-      "region": "国際 (オンライン)",
-      "category": "AIクリエイティブ",
-      "start": null,
-      "deadline": "2026-12-15",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver, GenFlix",
-      "status": "締切間近",
-      "firstSeen": "2026-10-23"
-    },
-    {
-      "name": "Florence AI Festival (FAIF)",
-      "organizer": null,
-      "region": "イタリア（フィレンツェ）",
-      "category": "AI映画",
-      "start": null,
-      "deadline": "2026-12-15",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "締切間近",
-      "firstSeen": "2026-10-16"
     },
     {
       "name": "ISEKAI ZERO AI原作コンテスト",
@@ -1054,14 +1068,14 @@
     {
       "name": "AI Slop Film Festival",
       "organizer": null,
-      "region": "カナダ（マーカム）",
-      "category": "映画/ビジュアルグリッチ",
+      "region": "国際（カナダ・マーカム）",
+      "category": "AI映画",
       "start": null,
       "deadline": "2026-12-16",
       "prize": null,
-      "requirement": "大胆な美的実験とデジタルディストーション（ビジュアルグリッチアワードの場合）",
+      "requirement": "AIを活用した映画作品",
       "url": null,
-      "source": "AI Film Festivals/ScreenWeaver",
+      "source": "ScreenWeaver, AI Film Society",
       "status": "締切間近",
       "firstSeen": "2026-09-23"
     },
@@ -1165,15 +1179,15 @@
     },
     {
       "name": "AKOOL AI Film Challenge",
-      "organizer": "AKOOL",
+      "organizer": null,
       "region": "国際",
       "category": "AI映画",
       "start": null,
       "deadline": "2026-12-20",
-      "prize": "$50,000 grand prize",
-      "requirement": null,
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
       "url": null,
-      "source": "Greenroll",
+      "source": "ScreenWeaver",
       "status": "締切間近",
       "firstSeen": "2026-10-31"
     },
@@ -1206,6 +1220,20 @@
       "firstSeen": "2026-07-31"
     },
     {
+      "name": "AI International Film Festivals",
+      "organizer": "The AI Project",
+      "region": "国際（米国ハリウッド中心）",
+      "category": "短編映画",
+      "start": "2026-11-30",
+      "deadline": "2026-12-21",
+      "prize": "50+ award categories, trophies",
+      "requirement": "AI革命の潜在的な結果を照らす作品、またはAIツールを広範に使用して制作された作品。短編・長編映画、ナラティブ、ドキュメンタリー、実験、AI、ハイブリッドAI、アニメーション。",
+      "url": "https://aifilmfest.org/",
+      "source": "FilmFreeway, 公式",
+      "status": "締切間近",
+      "firstSeen": "2026-11-29"
+    },
+    {
       "name": "AI International Film Festival (Monthly in Hollywood)",
       "organizer": "AI International Film Festivals",
       "region": "米国（ハリウッド）",
@@ -1234,6 +1262,20 @@
       "firstSeen": "2026-11-03"
     },
     {
+      "name": "NEXMUSE AI Music Video Contest",
+      "organizer": null,
+      "region": "国際",
+      "category": "AIミュージックビデオ",
+      "start": null,
+      "deadline": "2026-12-28",
+      "prize": null,
+      "requirement": "AIを活用したミュージックビデオ作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-11-17"
+    },
+    {
       "name": "NEXMUSE AI Music Video Contest 2027",
       "organizer": "AI Art Co., Ltd. (NEXMUSE)",
       "region": "国際",
@@ -1246,20 +1288,6 @@
       "source": "AI Film Contests, ScreenWeaver",
       "status": "締切間近",
       "firstSeen": "2026-11-06"
-    },
-    {
-      "name": "NEXMUSE AI Music Video Contest",
-      "organizer": null,
-      "region": "国際",
-      "category": "AIミュージックビデオ",
-      "start": null,
-      "deadline": "2026-12-28",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "募集中",
-      "firstSeen": "2026-11-17"
     },
     {
       "name": "MetaMorph x TapNow: Winter Activation",
@@ -1306,15 +1334,15 @@
     {
       "name": "Berlin AI Film Festival",
       "organizer": null,
-      "region": "ドイツ（ベルリン）",
-      "category": "実験・ハイブリッド作品",
+      "region": "国際（ドイツ・ベルリン）",
+      "category": "AI映画",
       "start": null,
       "deadline": "2026-12-31",
       "prize": null,
-      "requirement": null,
+      "requirement": "AIを活用した映画作品",
       "url": null,
-      "source": "ScreenWeaver",
-      "status": "募集中",
+      "source": "ScreenWeaver, AI Film Society",
+      "status": "締切間近",
       "firstSeen": "2026-10-23"
     },
     {
@@ -1633,24 +1661,24 @@
       "start": null,
       "deadline": "2027-01-01",
       "prize": null,
-      "requirement": null,
+      "requirement": "AIを活用したミュージックビデオ作品",
       "url": null,
       "source": "ScreenWeaver",
-      "status": "募集中",
+      "status": "締切間近",
       "firstSeen": "2026-10-12"
     },
     {
       "name": "IA Play International Film Festival Madrid",
       "organizer": null,
-      "region": "スペイン（マドリード）",
-      "category": "映画",
+      "region": "国際（スペイン・マドリード）",
+      "category": "AI映画",
       "start": null,
       "deadline": "2027-01-01",
       "prize": null,
-      "requirement": null,
+      "requirement": "AIを活用した映画作品",
       "url": null,
       "source": "ScreenWeaver",
-      "status": "募集中",
+      "status": "締切間近",
       "firstSeen": "2026-10-12"
     },
     {
@@ -1711,16 +1739,16 @@
     },
     {
       "name": "Chroma Awards Season 2",
-      "organizer": "ElevenLabs",
+      "organizer": "ElevenLabs (incubated by Project Odyssey)",
       "region": "国際",
-      "category": "映画＆テレビ（アクション、アドベンチャー、アニメーション、コメディ、ドキュメンタリー、ドラマ、ロマンス、実験映画）、ミュージックビデオ、広告、ゲーム、舞台裏",
+      "category": "映画, ミュージックビデオ, 広告, ゲーム, Behind-The-Scenes",
       "start": "2026-10-19",
       "deadline": "2027-01-07",
-      "prize": "現金および旅行特典45万ドル以上、学生賞受賞者には有給インターンシップ、ツール無料トライアル100万ドル以上",
-      "requirement": "AIネイティブなクリエイティブ作品。2026年2月1日以降に制作されたプロジェクトが対象。応募数無制限、1プロジェクトにつき1カテゴリー。",
-      "url": "https://www.chromaawards.com",
-      "source": "ScreenWeaver, AI Film Contests, Floyo (YouTube), Machine Cinema Hub, Entertainment and AI News",
-      "status": "募集中",
+      "prize": "賞金総額 $450,000+",
+      "requirement": "AIを活用したクリエイティブ作品。使用したツールのタグ付けと証明が必要。",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
       "firstSeen": "2026-07-20"
     },
     {
@@ -1808,6 +1836,20 @@
       "firstSeen": "2026-10-25"
     },
     {
+      "name": "Napoli AI Film Festival",
+      "organizer": null,
+      "region": "国際（イタリア・ナポリ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-01-10",
+      "prize": null,
+      "requirement": null,
+      "url": null,
+      "source": "AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-11-29"
+    },
+    {
       "name": "Napoli AI Film Festival (NAIFF)",
       "organizer": null,
       "region": "イタリア（ナポリ）",
@@ -1851,16 +1893,16 @@
     },
     {
       "name": "Hollywood AI Short Film Awards",
-      "organizer": "Hollywood AI Short Film Awards",
-      "region": "米国（ハリウッド）",
-      "category": "AI短編映画",
+      "organizer": null,
+      "region": "国際（米国ハリウッド）",
+      "category": "AIショートフィルム",
       "start": null,
       "deadline": "2027-01-11",
       "prize": null,
-      "requirement": null,
+      "requirement": "AIを活用したショートフィルム作品",
       "url": null,
       "source": "ScreenWeaver",
-      "status": "募集中",
+      "status": "締切間近",
       "firstSeen": "2026-10-12"
     },
     {
@@ -2270,6 +2312,20 @@
       "firstSeen": "2026-10-01"
     },
     {
+      "name": "LundinStudio AI Film Festival",
+      "organizer": "LundinStudio",
+      "region": "国際（オーストラリア・ヘレンズバーグ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-01-21",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver, AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-06-28"
+    },
+    {
       "name": "Ai Film Festival (LundinStudio)",
       "organizer": "LundinStudio",
       "region": "国際（オーストラリア）",
@@ -2282,20 +2338,6 @@
       "source": "aifilmfestival.com.au, FilmFreeway",
       "status": "募集中",
       "firstSeen": "2026-11-28"
-    },
-    {
-      "name": "LundinStudio AI Film Festival",
-      "organizer": "LundinStudio",
-      "region": "オーストラリア（ヘレンズバラ）",
-      "category": "映画",
-      "start": null,
-      "deadline": "2027-01-21",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "AI Film Festivals",
-      "status": "募集中",
-      "firstSeen": "2026-06-28"
     },
     {
       "name": "Cannes Film Awards (AI FILM category)",
@@ -2466,6 +2508,20 @@
       "firstSeen": "2026-11-28"
     },
     {
+      "name": "Chicago AI Film Festival",
+      "organizer": null,
+      "region": "国際（米国シカゴ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-01-31",
+      "prize": null,
+      "requirement": null,
+      "url": null,
+      "source": "AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-11-25"
+    },
+    {
       "name": "Chicago AI Film Festival 2027",
       "organizer": "Playground Pastime",
       "region": "米国（シカゴ）",
@@ -2478,20 +2534,6 @@
       "source": "AI Film Contests",
       "status": "募集中",
       "firstSeen": "2026-11-28"
-    },
-    {
-      "name": "Chicago AI Film Festival",
-      "organizer": null,
-      "region": "米国（シカゴ）",
-      "category": "映画",
-      "start": null,
-      "deadline": "2027-01-31",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "AI Film Festivals",
-      "status": "募集中",
-      "firstSeen": "2026-11-25"
     },
     {
       "name": "Kursaal-AI Film Festival San Sebastián 2027",
@@ -2567,28 +2609,28 @@
       "name": "生成AI映像コンテスト「BLOOM」",
       "organizer": "株式会社シースリーフィルム, LightKing株式会社",
       "region": "日本",
-      "category": "実写/アニメ",
+      "category": "実写部門, アニメ部門",
       "start": "2026-12-04",
       "deadline": "2027-02-01",
-      "prize": "総額100万円 (グランプリ各1点、審査員特別賞5点)",
-      "requirement": "1分以上3分以内の生成AI映像作品（実写部門はフル生成AIまたは実写と生成AIのハイブリッド、アニメ部門は2D・3Dアニメーション）",
+      "prize": "賞金総額100万円",
+      "requirement": "AIツールを活用して制作されたオリジナルショート映像作品。1分以上3分以内。フル生成AI作品または実写と生成AIのハイブリッド作品。",
       "url": "https://bloom-aicontest.com/",
-      "source": "PR TIMES",
+      "source": "PR TIMES, 公式",
       "status": "まもなく開始",
       "firstSeen": "2026-11-23"
     },
     {
       "name": "Indywood International AI Cinefest",
-      "organizer": "Indywood International AI Cinefest",
-      "region": "インド（コーチ / カカナーダ）",
+      "organizer": null,
+      "region": "国際",
       "category": "AI映画",
       "start": null,
       "deadline": "2027-02-01",
       "prize": null,
-      "requirement": null,
+      "requirement": "AIを活用した映画作品",
       "url": null,
-      "source": "ScreenWeaver, GenFlix",
-      "status": "募集中",
+      "source": "ScreenWeaver",
+      "status": "締切間近",
       "firstSeen": "2026-10-27"
     },
     {
@@ -2718,6 +2760,20 @@
       "firstSeen": "2026-07-31"
     },
     {
+      "name": "Milan AI Festival",
+      "organizer": null,
+      "region": "国際（イタリア・ミラノ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-02-15",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver, AI Film Society",
+      "status": "締切間近",
+      "firstSeen": "2026-10-31"
+    },
+    {
       "name": "WAIFF Cannes 2027 Grand Finale",
       "organizer": "World AI Film Festival (WAIFF)",
       "region": "フランス（カンヌ）",
@@ -2730,20 +2786,6 @@
       "source": "ScreenWeaver, WAIFF Competition Rules",
       "status": "募集中",
       "firstSeen": "2026-11-20"
-    },
-    {
-      "name": "Milan AI Festival",
-      "organizer": null,
-      "region": "イタリア（ミラノ）",
-      "category": "映画",
-      "start": null,
-      "deadline": "2027-02-15",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "AI Film Festivals",
-      "status": "募集中",
-      "firstSeen": "2026-10-31"
     },
     {
       "name": "World AI Film Festival (WAIFF) Cannes",
@@ -2870,20 +2912,6 @@
       "source": "ScreenWeaver",
       "status": "募集中",
       "firstSeen": "2026-11-12"
-    },
-    {
-      "name": "World AI Film Festival (WAIFF) - Cannes Grand Finale",
-      "organizer": "World AI Film Festival",
-      "region": "国際（フランス、カンヌ）",
-      "category": "映画",
-      "start": null,
-      "deadline": "2027-02-15",
-      "prize": null,
-      "requirement": "任意の言語。英語字幕必須。",
-      "url": "https://worldaifilmfestival.com/",
-      "source": "worldaifilmfestival.com, Hollywood.AI",
-      "status": "募集中",
-      "firstSeen": "2026-11-10"
     },
     {
       "name": "World A.I. Film Festival — Cannes (WAIFF Cannes) 2027",
@@ -3138,20 +3166,6 @@
       "firstSeen": "2026-11-13"
     },
     {
-      "name": "第2回 日中国際アニメAI映画祭",
-      "organizer": "公益財団法人角川文化振興財団",
-      "region": "日本（埼玉県所沢市）",
-      "category": "アニメーション (長編, 短編, ショートショート, Under 1 minute)",
-      "start": null,
-      "deadline": "2027-02-28",
-      "prize": "賞金あり, 交通費支給 (入賞者)",
-      "requirement": "AIを活用したアニメーション作品. 2025年5月以降の作品が対象.",
-      "url": "https://jciaff.com/",
-      "source": "ファインディングシネフェス",
-      "status": "募集中",
-      "firstSeen": "2026-10-15"
-    },
-    {
       "name": "A' Generative, Algorithmic, Parametric and AI-Assisted Design Award",
       "organizer": "A' Design Award and Competition",
       "region": "国際",
@@ -3178,6 +3192,20 @@
       "source": "ファインディングシネフェス",
       "status": "募集中",
       "firstSeen": "2026-10-17"
+    },
+    {
+      "name": "Hong Kong AI International Film Festival (HKAIIFF) 2027",
+      "organizer": null,
+      "region": "国際（香港）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-03-01",
+      "prize": "Unicorn Awards",
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "締切間近",
+      "firstSeen": "2026-08-29"
     },
     {
       "name": "2nd Aion Digital Art Prize",
@@ -3220,20 +3248,6 @@
       "source": "ScreenWeaver, GenFlix, Hollywood.AI",
       "status": "募集中",
       "firstSeen": "2026-10-23"
-    },
-    {
-      "name": "Hong Kong AI International Film Festival (HKAIIFF) 2027",
-      "organizer": "Hong Kong AI International Film Festival Association",
-      "region": "中国（香港）",
-      "category": "AI映画 (AI-native films, Creative Method, Digital Character, Worldbuilding)",
-      "start": "2026-10-01",
-      "deadline": "2027-03-01",
-      "prize": "Seven Unicorn Awards",
-      "requirement": "AIが主要な視聴覚素材、パフォーマンス、物語構成、生成ルール、または視聴体験に実質的に貢献していること",
-      "url": "https://hkaiiff.io/",
-      "source": "The Manila Times, AI Film Contests",
-      "status": "募集中",
-      "firstSeen": "2026-08-29"
     },
     {
       "name": "Hong Kong AI International Film Festival 2027",
@@ -3348,6 +3362,20 @@
       "firstSeen": "2026-11-14"
     },
     {
+      "name": "World Film Festival in Cannes, Remember the Future (AI category)",
+      "organizer": "World Film Festival in Cannes",
+      "region": "国際（フランス・カンヌ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-03-30",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-11-29"
+    },
+    {
       "name": "World Film Festival in Cannes (Best AI Film award)",
       "organizer": "World Film Festival",
       "region": "国際（カンヌ、フランス）",
@@ -3420,14 +3448,14 @@
     {
       "name": "Runway AI Festival 2027",
       "organizer": "Runway",
-      "region": "国際（ニューヨーク、東京、ロサンゼルス）",
-      "category": "映画（短編映画 3-10分）、広告、ファッション、ゲーム、デザイン",
+      "region": "国際",
+      "category": "映画, 広告, ファッション, ゲーム, デザイン",
       "start": "2026-11-18",
       "deadline": "2027-04-05",
-      "prize": "グランプリ50,000ドル + Runwayクレジット1,000,000（映画部門）、ゴールド25,000ドル、シルバー10,000ドル、オノリー5,000ドル、メリット1,000ドル。ファッション部門グランプリ10,000ドル + Runwayクレジット500,000。",
-      "requirement": "映画はAI生成ビデオを組み込んだ完全なストーリーであること。デザイン部門はAIがデザインプロセスまたは最終デザインに明確に示されていること。応募料無料。",
-      "url": "https://runwayml.com/aifestival/",
-      "source": "Runway AI Festival公式ページ, Bottle Rocket Content",
+      "prize": "Grand Prix $50,000 + 1,000,000 Runway credits",
+      "requirement": "AI生成ビデオコンテンツを含む3〜10分の短編映画。AI技術の説明が必要。",
+      "url": "https://aif.runwayml.com/",
+      "source": "公式, YouTube",
       "status": "募集中",
       "firstSeen": "2026-11-19"
     },
@@ -3460,6 +3488,20 @@
       "firstSeen": "2026-11-14"
     },
     {
+      "name": "K-Culture AI International Film Festival (KCAIF) 2027",
+      "organizer": null,
+      "region": "国際（韓国・ソウル）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-04-10",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-10-23"
+    },
+    {
       "name": "K-Culture AI International Film Festival (KCAIF)",
       "organizer": "KCAIF",
       "region": "国際",
@@ -3472,20 +3514,6 @@
       "source": "ScreenWeaver",
       "status": "募集中",
       "firstSeen": "2026-10-27"
-    },
-    {
-      "name": "K-Culture AI International Film Festival (KCAIF) 2027",
-      "organizer": null,
-      "region": "韓国",
-      "category": "AI映画",
-      "start": null,
-      "deadline": "2027-04-10",
-      "prize": null,
-      "requirement": null,
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "募集中",
-      "firstSeen": "2026-10-23"
     },
     {
       "name": "Red Rocks AI Film Festival 2027",
@@ -3504,12 +3532,12 @@
     {
       "name": "PROMPT Festival Toronto",
       "organizer": null,
-      "region": "国際（トロント）",
+      "region": "国際（カナダ・トロント）",
       "category": "AI映画",
       "start": null,
       "deadline": "2027-04-16",
       "prize": null,
-      "requirement": "AIを用いた映画作品。",
+      "requirement": "AIを活用した映画作品",
       "url": null,
       "source": "ScreenWeaver",
       "status": "募集中",
@@ -3544,6 +3572,20 @@
       "firstSeen": "2026-10-05"
     },
     {
+      "name": "UK Film AI Awards 2027",
+      "organizer": "UK Film Network",
+      "region": "国際（英国・ロンドン）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-04-21",
+      "prize": null,
+      "requirement": "3〜10分の映画。AIが意味のある創造的役割を果たすこと。ハイブリッド作品も歓迎。",
+      "url": "https://ukfilm.ai/",
+      "source": "ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-11-20"
+    },
+    {
       "name": "UK Film AI Awards",
       "organizer": "UK Film AI Awards",
       "region": "英国（ロンドンで決勝）",
@@ -3560,16 +3602,30 @@
     {
       "name": "Red Rocks AI Film Festival",
       "organizer": null,
-      "region": "米国（セントジョージ）",
-      "category": "映画",
+      "region": "国際（米国・セントジョージ）",
+      "category": "AI映画",
       "start": null,
       "deadline": "2027-04-24",
       "prize": null,
       "requirement": null,
       "url": null,
-      "source": "AI Film Festivals",
+      "source": "AI Film Society",
       "status": "募集中",
       "firstSeen": "2026-10-23"
+    },
+    {
+      "name": "Horizons IA 2027",
+      "organizer": null,
+      "region": "国際（ウルグアイ・プンタデルエステ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-04-26",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-11-11"
     },
     {
       "name": "Horizons IA in Punta del Este",
@@ -3586,20 +3642,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "name": "Horizons IA 2027",
-      "organizer": "Horizons IA",
-      "region": "ウルグアイ (Punta del Este)",
-      "category": "実験映画/ビデオクリップ (up to 5 minutes)",
-      "start": null,
-      "deadline": "2027-04-26",
-      "prize": null,
-      "requirement": "実験映画およびビデオクリップ、最大5分",
-      "url": null,
-      "source": "ScreenWeaver",
-      "status": "募集中",
-      "firstSeen": "2026-11-11"
-    },
-    {
       "name": "Seoul International AI Film Festival (SIAFF) - Extended Deadline",
       "organizer": "Seoul International AI Film Festival",
       "region": "国際（ソウル）",
@@ -3612,6 +3654,34 @@
       "source": "Sfilmmaker",
       "status": "募集中",
       "firstSeen": "2026-11-14"
+    },
+    {
+      "name": "Seoul International AI Film Festival (SIAFF)",
+      "organizer": null,
+      "region": "国際（韓国・ソウル）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": "2027-04-30",
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "name": "Bengaluru International Short Film Festival (AI Film section)",
+      "organizer": null,
+      "region": "国際（インド・ベンガルール）",
+      "category": "AI映画",
+      "start": "2027-02-01",
+      "deadline": "2027-04-30",
+      "prize": null,
+      "requirement": "30分以内の作品。AI生成ショットを各シーンに含めること。英語字幕必須。",
+      "url": null,
+      "source": "ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-11-29"
     },
     {
       "name": "Bengaluru International Short Film Festival 2027 — AI Category",
@@ -3629,15 +3699,15 @@
     },
     {
       "name": "AI for Good Film Festival 2027",
-      "organizer": "ITU / AI for Good (国連専門機関)",
-      "region": "国際（スイス、ジュネーブ）",
-      "category": "短編映画、ドキュメンタリー、実験映画",
+      "organizer": "ITU",
+      "region": "国際（スイス・ジュネーブ）",
+      "category": "短編映画",
       "start": "2027-01-15",
       "deadline": "2027-05-01",
-      "prize": "AI for Good Global Summit 2027への招待（スピーカーパス付き）、公式トロフィー、認知度向上/露出。現金賞金なし。",
-      "requirement": "2026年9月1日から2027年5月1日までに完成した1〜10分の映画。AIが映画制作プロセスの中核要素であること（必ずしも完全にAI生成である必要はない）。英語以外の言語の作品は英語字幕が必要。1チームにつき1作品。応募料無料。",
-      "url": "https://aiforgood.itu.int/",
-      "source": "AI for Goodウェブサイト, ScreenWeaver, Pamper Me Network, AI Film Contests",
+      "prize": "AI for Good Film Festival trophy, Invitation to AI for Good Global Summit 2027",
+      "requirement": "AI技術が映画制作プロセスの核となる1〜10分の作品。グローバルな課題解決について語る作品。2026年9月1日から2027年5月1日の間に完成した作品。",
+      "url": "https://aiforgood.itu.int/summit/2027/ai-for-good-film-festival/",
+      "source": "公式, ScreenWeaver",
       "status": "まもなく開始",
       "firstSeen": "2026-09-15"
     },
@@ -4062,6 +4132,90 @@
       "firstSeen": "2026-08-17"
     },
     {
+      "name": "ロボットカーニバルAIフィルムコンテスト",
+      "organizer": "AiHUB株式会社",
+      "region": "日本",
+      "category": "短編SF映像",
+      "start": "2026-08-29",
+      "deadline": null,
+      "prize": null,
+      "requirement": "AI×ロボットと、どう生きるか、という問いに対する新しい時代の物語をクリエイター自身の解釈で描き出すこと。",
+      "url": null,
+      "source": "PR TIMES",
+      "status": "募集中",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "name": "映像クリエイティブチャレンジ2026",
+      "organizer": "映像クリエイティブチャレンジ実行委員会",
+      "region": "日本（静岡県）",
+      "category": "生成AI部門, 3DCG・XR展示部門",
+      "start": null,
+      "deadline": null,
+      "prize": "優秀作品を静岡東宝会館で上映",
+      "requirement": "生成AIを使用するなどして作られた動画作品。",
+      "url": null,
+      "source": "公募データベース",
+      "status": "募集中",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "name": "World AI Film Festival 2027 in TOKYO",
+      "organizer": "World AI Film Festival",
+      "region": "日本（東京）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": null,
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": null,
+      "source": "公式",
+      "status": "まもなく開始",
+      "firstSeen": "2026-09-08"
+    },
+    {
+      "name": "第2回日中国際アニメAI映画祭",
+      "organizer": "Japan Contents Gate",
+      "region": "日本（国際）",
+      "category": "アニメーション",
+      "start": null,
+      "deadline": null,
+      "prize": null,
+      "requirement": "AIによって広がるアニメーションの新たな可能性を国内外に発信。",
+      "url": "https://www.jciaff.net",
+      "source": "Japan Contents Gate",
+      "status": "まもなく開始",
+      "firstSeen": "2026-10-15"
+    },
+    {
+      "name": "World AI Film Festival (WAIFF) - Cannes Grand Finale",
+      "organizer": "World AI Film Festival",
+      "region": "国際（フランス・カンヌ）",
+      "category": "AI映画",
+      "start": null,
+      "deadline": null,
+      "prize": "Industry meetings and partnerships",
+      "requirement": "少なくとも3つの生成AIツールを使用し、そのうち1つは画像生成用であること。AI使用の説明PDFが必要。ハイブリッド作品も可。",
+      "url": "https://www.worldaifilmfest.com/",
+      "source": "公式, ScreenWeaver",
+      "status": "募集中",
+      "firstSeen": "2026-11-10"
+    },
+    {
+      "name": "World AI Film Festival (WAIFF) - Beijing Edition",
+      "organizer": "World AI Film Festival",
+      "region": "国際（中国・北京）",
+      "category": "AI映画",
+      "start": "2026-09-21",
+      "deadline": null,
+      "prize": null,
+      "requirement": "AIを活用した映画作品",
+      "url": "https://www.worldaifilmfest.com/",
+      "source": "公式",
+      "status": "募集中",
+      "firstSeen": "2026-11-29"
+    },
+    {
       "name": "横須賀 × パルクール × AI: AIクリエイティブ・アワード",
       "organizer": null,
       "region": "日本（横須賀市）",
@@ -4286,20 +4440,6 @@
       "firstSeen": "2026-11-23"
     },
     {
-      "name": "UK Film AI Awards 2027",
-      "organizer": "UK Film Network",
-      "region": "国際（英国）",
-      "category": "短編映画",
-      "start": null,
-      "deadline": null,
-      "prize": null,
-      "requirement": "AIを用いて制作された優れた映画作品。3～10分の短編映画。",
-      "url": "https://filmfreeway.com/UKFilmAIAwards",
-      "source": "FilmFreeway",
-      "status": "募集中",
-      "firstSeen": "2026-11-20"
-    },
-    {
       "name": "World AI Film Festival (WAIFF) Japan (Tokyo)",
       "organizer": "World AI Film Festival",
       "region": "日本",
@@ -4354,20 +4494,6 @@
       "source": "公式",
       "status": "まもなく開始",
       "firstSeen": "2026-11-20"
-    },
-    {
-      "name": "World AI Film Festival 2027 in TOKYO",
-      "organizer": "World AI Film Festival (WAiFF)",
-      "region": "日本（東京）",
-      "category": "AI映画",
-      "start": null,
-      "deadline": null,
-      "prize": null,
-      "requirement": "AI映画",
-      "url": null,
-      "source": "公式サイト",
-      "status": "まもなく開始",
-      "firstSeen": "2026-09-08"
     },
     {
       "name": "COLOTEK（コロテック） (UVERworldコラボレーション)",
